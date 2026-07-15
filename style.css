@@ -1,0 +1,143 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image: radial-gradient(circle at 1px 1px, rgba(120, 90, 60, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+.dark body {
+  background-image: url('wave-bg.svg');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-color: #050505;
+}
+
+.nav-link {
+  color: inherit;
+  opacity: 0.75;
+  transition: opacity 0.2s ease;
+}
+.nav-link:hover {
+  opacity: 1;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.section-title::before {
+  content: "";
+  width: 0.6rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #c97f36, #1c1917);
+  display: inline-block;
+}
+
+.card {
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  background: rgba(250, 245, 237, 0.75);
+  border: 1px solid rgba(120, 90, 60, 0.18);
+  box-shadow: 0 1px 3px rgba(28, 25, 23, 0.08);
+}
+.dark .card {
+  background: rgba(28, 25, 23, 0.55);
+  border-color: rgba(214, 178, 140, 0.15);
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem 1rem;
+  border-radius: 1rem;
+  background: rgba(250, 245, 237, 0.75);
+  border: 1px solid rgba(120, 90, 60, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.dark .skill-card {
+  background: rgba(28, 25, 23, 0.55);
+  border-color: rgba(214, 178, 140, 0.15);
+}
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(146, 64, 14, 0.18);
+}
+.skill-emoji {
+  font-size: 1.75rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: rgba(250, 245, 237, 0.85);
+  border: 1px solid rgba(120, 90, 60, 0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.dark .project-card {
+  background: rgba(28, 25, 23, 0.6);
+  border-color: rgba(214, 178, 140, 0.15);
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px rgba(28, 25, 23, 0.16);
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #92400e;
+}
+.dark .project-link {
+  color: #fbbf24;
+}
+
+.tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(180, 101, 42, 0.14);
+  color: #7c3a10;
+}
+.dark .tag {
+  background: rgba(251, 191, 36, 0.15);
+  color: #fde68a;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  border: 1px solid rgba(120, 90, 60, 0.3);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.contact-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(180, 101, 42, 0.1);
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
